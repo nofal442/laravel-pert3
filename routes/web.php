@@ -1,7 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\LibraryController;
 
+Route::get('/library', [LibraryController::class, 'index']);
 /*
 |--------------------------------------------------------------------------
 | Web Routes
