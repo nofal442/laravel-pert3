@@ -2,8 +2,11 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Seeder;
 use App\Models\Author;
+use Illuminate\Database\Seeder;
+use Database\Seeders\BookSeeder;
+use Database\Seeders\GenreSeeder;
+use Database\Seeders\AuthorSeeder;
 
 class DatabaseSeeder extends Seeder
 {
