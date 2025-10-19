@@ -2,16 +2,12 @@
 
 namespace App\Models;
 
-class Author
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Author extends Model
 {
-    public static function all()
-    {
-        return [
-            ['id' => 1, 'name' => 'J.K. Rowling'],
-            ['id' => 2, 'name' => 'Isaac Asimov'],
-            ['id' => 3, 'name' => 'Agatha Christie'],
-            ['id' => 4, 'name' => 'Jane Austen'],
-            ['id' => 5, 'name' => 'Stephen King'],
-        ];
-    }
+    use HasFactory;
+
+    protected $fillable = ['name', 'biography'];
 }
